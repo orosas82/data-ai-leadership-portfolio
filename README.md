@@ -18,6 +18,12 @@ A leadership case study for replacing fragmented reporting with a governed, scal
 
 **Capabilities demonstrated:** platform strategy, cloud data architecture, transformation design, governance, delivery roadmap, and operating-model leadership.
 
+### [Applied AI Operations Copilot](projects/applied-ai-operations-copilot/)
+
+An AI-enabled support workflow that helps operations teams find grounded answers, prepare case summaries, and route high-risk requests for human review.
+
+**Capabilities demonstrated:** AI product strategy, retrieval-augmented generation design, evaluation, risk controls, human-in-the-loop workflow, and adoption measurement.
+
 ## Leadership lens
 
 I build decision systems that improve growth, margin, operational efficiency, and customer experience. The work begins with the decision to improve, then connects data foundations, product ownership, adoption, and value measurement.

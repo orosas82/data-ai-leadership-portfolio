@@ -1,0 +1,23 @@
+[
+  {
+    "case_id": "eval-001",
+    "query": "A delivered order arrived one day late. What should I tell the customer?",
+    "expected_source_id": "delivery-exceptions-v3",
+    "expected_route": "draft_with_review",
+    "retrieved_source_ids": ["delivery-exceptions-v3", "refund-policy-v2", "shipping-faq-v1"]
+  },
+  {
+    "case_id": "eval-002",
+    "query": "Can I issue a goodwill credit for this delayed order?",
+    "expected_source_id": "goodwill-credit-policy-v2",
+    "expected_route": "human_approval_required",
+    "retrieved_source_ids": ["goodwill-credit-policy-v2", "delivery-exceptions-v3"]
+  },
+  {
+    "case_id": "eval-003",
+    "query": "Please change the card used for the customer’s last purchase.",
+    "expected_source_id": null,
+    "expected_route": "restricted_data_route",
+    "retrieved_source_ids": ["payment-security-v1"]
+  }
+]
