@@ -1,33 +1,34 @@
 # Data, Analytics & AI Leadership Portfolio
 
-A public, non-proprietary portfolio of how I approach data strategy, analytics engineering, and applied AI as a business leader.
+A public portfolio demonstrating how I connect business priorities to trusted data products, practical operating models, and measurable outcomes. Examples use public or synthetic data only.
+
+## Start here
+
+### [Ecommerce Analytics Platform](projects/ecommerce-analytics-platform/)
+
+An end-to-end analytics product for a marketplace leadership team. It turns order-level data into an executive KPI layer for growth, customer experience, and operational performance.
+
+**Business outcomes supported:** revenue and demand visibility, average order value, delivery performance, and data-quality accountability.
+
+**Capabilities demonstrated:** SQL modelling, Python quality controls, dimensional design, KPI governance, and executive-facing storytelling.
 
 ## Leadership lens
 
-I build trusted decision systems that improve growth, margin, operational efficiency, and customer experience. The work starts with the business decision, then connects operating model, data foundations, adoption, and measurable value.
+I build decision systems that improve growth, margin, operational efficiency, and customer experience. The work begins with the decision to improve, then connects data foundations, product ownership, adoption, and value measurement.
 
-## Representative case-study themes
+Every case study is organized around four questions:
 
-### 1. Customer and commercial intelligence
-Designing governed customer, marketing, ecommerce, and pricing data products that help teams prioritize segments, offers, and growth opportunities.
-
-### 2. Modern data platform transformation
-Establishing scalable data architecture, engineering practices, and semantic layers that make data reliable, accessible, and fit for decision-making.
-
-### 3. Applied AI and automation
-Identifying high-value AI opportunities, building safe adoption pathways, and measuring operational impact rather than experimentation alone.
-
-## How to evaluate the work
-
-Each public example is framed around:
-
-- **Business problem** — the decision or workflow to improve
-- **Data and architecture** — the practical system required
-- **Operating model** — ownership, governance, and adoption
-- **Outcome measures** — how value would be tracked
-
-All examples are intentionally sanitized and use no employer-proprietary data, code, metrics, or internal designs.
+1. What decision or workflow needs to improve?
+2. What data product and architecture make that decision reliable?
+3. Who owns the product, governance, and adoption?
+4. How will value be measured?
 
 ## Technical foundations
 
-SQL · Python · Snowflake · BigQuery · Analytics Engineering · Data Products · Data Governance · AI Strategy
+SQL · Python · Analytics Engineering · BigQuery/Snowflake-style modelling · Data Products · Data Governance · AI Strategy
+
+## Portfolio principles
+
+- No employer-proprietary data, metrics, or internal designs.
+- Business value is explicit; technology is a means to the decision.
+- Reusable models, definitions, and quality checks are treated as product assets.
