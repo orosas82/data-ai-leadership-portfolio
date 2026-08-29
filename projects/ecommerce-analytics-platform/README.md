@@ -1,5 +1,7 @@
 # Ecommerce Analytics Platform
 
+[← Portfolio home](../../README.md)
+
 ## Executive summary
 
 This flagship case study shows how an ecommerce organization can turn fragmented order data into a governed performance product for commercial and operations leaders. It is intentionally built with synthetic/public-data patterns so the approach is portable and non-proprietary.

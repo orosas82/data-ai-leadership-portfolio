@@ -1,46 +1,55 @@
 # Data, Analytics & AI Leadership Portfolio
 
-A public portfolio demonstrating how I connect business priorities to trusted data products, practical operating models, and measurable outcomes. Examples use public or synthetic data only.
+![Data, analytics, and AI leadership portfolio banner](assets/portfolio-banner.png)
 
-## Start here
+I build trusted decision systems that connect business priorities, modern data foundations, practical AI, accountable operating models, and measurable value.
 
-### [Ecommerce Analytics Platform](projects/ecommerce-analytics-platform/)
+This portfolio uses public or synthetic data only. It is designed to show not just what I can build, but how I frame decisions, establish ownership, manage risk, and move capabilities into business adoption.
 
-An end-to-end analytics product for a marketplace leadership team. It turns order-level data into an executive KPI layer for growth, customer experience, and operational performance.
+## Flagship work
 
-**Business outcomes supported:** revenue and demand visibility, average order value, delivery performance, and data-quality accountability.
+| Project | Leadership question | Evidence included |
+| --- | --- | --- |
+| **[Ecommerce Analytics Platform](projects/ecommerce-analytics-platform/)** | How do we create one trusted view of commercial and fulfillment performance? | Executive KPI contract, dimensional model, SQL transformations, Python quality controls, sample data, and dashboard |
+| **[Modern Data Platform Transformation](projects/modern-data-platform-transformation/)** | How do we replace fragmented reporting without creating a high-risk “big bang” program? | Target architecture, 90-day roadmap, data-product operating model, quality contract, and governed mart example |
+| **[Applied AI Operations Copilot](projects/applied-ai-operations-copilot/)** | How can AI make an operational workflow faster while keeping high-impact decisions human-controlled? | Grounded architecture, use-case economics, evaluation plan, risk controls, sample cases, and working routing logic |
 
-**Capabilities demonstrated:** SQL modelling, Python quality controls, dimensional design, KPI governance, and executive-facing storytelling.
+## What this portfolio demonstrates
 
-### [Modern Data Platform Transformation](projects/modern-data-platform-transformation/)
+### Business and product leadership
 
-A leadership case study for replacing fragmented reporting with a governed, scalable data platform. It focuses on migration decisions, accountable ownership, data reliability, and adoption.
+- Start with the decision, workflow, or business outcome—not the technology.
+- Translate strategy into a focused product roadmap with clear ownership.
+- Treat adoption and measurable value as part of delivery.
 
-**Capabilities demonstrated:** platform strategy, cloud data architecture, transformation design, governance, delivery roadmap, and operating-model leadership.
+### Data and platform leadership
 
-### [Applied AI Operations Copilot](projects/applied-ai-operations-copilot/)
+- Design governed analytics products with reusable definitions and observable quality.
+- Balance near-term delivery with scalable architecture and operating standards.
+- Make reliability, security, lineage, and accountability visible.
 
-An AI-enabled support workflow that helps operations teams find grounded answers, prepare case summaries, and route high-risk requests for human review.
+### Applied AI leadership
 
-**Capabilities demonstrated:** AI product strategy, retrieval-augmented generation design, evaluation, risk controls, human-in-the-loop workflow, and adoption measurement.
+- Select bounded, valuable workflows instead of pursuing AI for its own sake.
+- Establish evaluation, human-review controls, and incident ownership before scale.
+- Connect model behavior to operational outcomes and risk tolerances.
 
-## Leadership lens
+## How to review the work
 
-I build decision systems that improve growth, margin, operational efficiency, and customer experience. The work begins with the decision to improve, then connects data foundations, product ownership, adoption, and value measurement.
+Each flagship project can be evaluated through four lenses:
 
-Every case study is organized around four questions:
-
-1. What decision or workflow needs to improve?
-2. What data product and architecture make that decision reliable?
-3. Who owns the product, governance, and adoption?
-4. How will value be measured?
+1. **Business problem** — the decision or workflow being improved.
+2. **Data and architecture** — the practical system required to support it.
+3. **Operating model** — ownership, governance, controls, and adoption.
+4. **Outcome measures** — how value, quality, reliability, and risk are tracked.
 
 ## Technical foundations
 
-SQL · Python · Analytics Engineering · BigQuery/Snowflake-style modelling · Data Products · Data Governance · AI Strategy
+`SQL` · `Python` · `Analytics Engineering` · `BigQuery / Snowflake patterns` · `Dimensional Modelling` · `Data Products` · `Data Governance` · `Retrieval-Augmented Generation` · `AI Evaluation`
 
 ## Portfolio principles
 
-- No employer-proprietary data, metrics, or internal designs.
-- Business value is explicit; technology is a means to the decision.
-- Reusable models, definitions, and quality checks are treated as product assets.
+- No employer-proprietary data, code, metrics, or internal designs.
+- Technology choices remain subordinate to business value and operating context.
+- Definitions, quality controls, evaluation assets, and ownership models are treated as product artifacts.
+- Examples are intentionally concise enough to review while showing the judgment behind the implementation.

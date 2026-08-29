@@ -1,5 +1,7 @@
 # Applied AI Operations Copilot
 
+[← Portfolio home](../../README.md)
+
 ## Executive summary
 
 This case study designs an AI copilot for customer and operations teams that need faster access to current policies, process guidance, and case context. The product does not replace accountable people: it retrieves approved knowledge, prepares a cited draft, and routes sensitive or high-impact actions to human review.

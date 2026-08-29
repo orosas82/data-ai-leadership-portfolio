@@ -1,5 +1,7 @@
 # Modern Data Platform Transformation
 
+[← Portfolio home](../../README.md)
+
 ## Executive summary
 
 This case study demonstrates a practical path from fragmented reports and inconsistent metric definitions to a reliable, governed data platform. It is designed for a business that has grown beyond spreadsheet-based reporting and needs trusted, scalable decision support without attempting a risky “big bang” replacement.
