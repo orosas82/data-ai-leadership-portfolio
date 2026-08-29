@@ -12,6 +12,12 @@ An end-to-end analytics product for a marketplace leadership team. It turns orde
 
 **Capabilities demonstrated:** SQL modelling, Python quality controls, dimensional design, KPI governance, and executive-facing storytelling.
 
+### [Modern Data Platform Transformation](projects/modern-data-platform-transformation/)
+
+A leadership case study for replacing fragmented reporting with a governed, scalable data platform. It focuses on migration decisions, accountable ownership, data reliability, and adoption.
+
+**Capabilities demonstrated:** platform strategy, cloud data architecture, transformation design, governance, delivery roadmap, and operating-model leadership.
+
 ## Leadership lens
 
 I build decision systems that improve growth, margin, operational efficiency, and customer experience. The work begins with the decision to improve, then connects data foundations, product ownership, adoption, and value measurement.
